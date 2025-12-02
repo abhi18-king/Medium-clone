@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+.write-container {
+  background: #fafafa;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.write-box {
+  width: 800px;
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  border: 1px solid #e2e2e2;
+  transition: 0.25s;
+}
+
+.write-box:hover {
+  border-color: #000;
+}
+
+/* Title input like Medium */
+.write-title {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 8px 0;
+  margin-bottom: 15px;
+}
+
+/* Description Large Box like Medium Editor */
+.write-desc {
+  width: 100%;
+  height: 350px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  line-height: 1.6;
+  resize: none;
+  margin-bottom: 25px;
+}
+
+/* Publish Button */
+.publish-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.publish-btn:hover {
+  background: #333;
+}
+
+/* Mobile Responsive */
+@media(max-width: 900px) {
+  .write-box {
+    width: 95%;
+    padding: 25px;
+  }
+  .write-title {
+    font-size: 26px;
+  }
+  .write-desc {
+    height: 280px;
+    font-size: 16px;
+  }
+}

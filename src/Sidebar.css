@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+/* Sidebar Container */
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 230px;
+  height: calc(100vh - 70px);
+  border-right: 1px solid #e2e2e2;
+  background: #fff;
+  padding: 20px;
+}
+
+/* Logo / Title */
+.sidebar-logo {
+  font-size: 22px;
+  font-weight: 700;
+  padding-left: 5px;
+  margin-bottom: 20px;
+}
+
+/* Menu Buttons */
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-item {
+  font-size: 17px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #444;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+/* Hover effect like Medium */
+.sidebar-item:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Sidebar Icons */
+.icon {
+  font-size: 22px;
+}
+
+/* Saved Articles count badge */
+.count-badge {
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-left: auto;
+}
+
+/* Mobile - hide sidebar */
+@media(max-width: 900px) {
+  .sidebar {
+    display: none;
+  }
+}

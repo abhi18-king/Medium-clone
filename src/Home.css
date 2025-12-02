@@ -1,0 +1,150 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+/* Page Layout */
+.home-container {
+  display: flex;
+  background: #fafafa;
+  min-height: 100vh;
+  padding: 20px 40px;
+}
+
+/* Feed Layout */
+.feed-container {
+  width: 100%;
+  padding-left: 100px;
+  padding-right: -100px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Header Row: Title + Search */
+.feed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 50px;
+}
+
+.home-heading {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+  color: #111;
+}
+
+/* Search Field */
+.search-input {
+  width: 320px;
+  padding: 10px 16px;
+  border-radius: 22px;
+  border: 1px solid #ccc;
+  background: white;
+  outline: none;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.search-input:focus {
+  border-color: #000;
+}
+
+/* Card Styling */
+.post-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e2e2;
+  padding: 20px 22px;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.post-card:hover {
+  border-color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.post-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.post-desc {
+  font-size: 15px;
+  color: #555;
+}
+
+/* Bookmark */
+.save-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Edit & Delete Buttons */
+.edit-delete-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  transition: 0.25s;
+}
+
+.edit-btn { background: #007bff; }
+.edit-btn:hover { background: #0056b3; }
+
+.delete-btn { background: #dc3545; }
+.delete-btn:hover { background: #b71c1c; }
+
+.no-result {
+  text-align: center;
+  color: #777;
+}
+
+/* Floating Write Button */
+.write-btn {
+  width: 55px;
+  height: 55px;
+  background: black;
+  color: white;
+  border-radius: 50%;
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media(max-width: 900px) {
+  .feed-container {
+    padding-left: 0;
+  }
+  .feed-header {
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .search-input {
+    width: 100%;
+  }
+}

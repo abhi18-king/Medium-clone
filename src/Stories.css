@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+/* ==================== Page Layout ==================== */
+.stories-container {
+  background: #fafafa;
+  min-height: 100vh;
+  padding: 30px 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.stories-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  margin-left: 250px; /* Sidebar space */
+}
+
+/* List of Stories */
+.stories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 100px; /* Sidebar space */
+  padding-right: -100px;
+}
+
+/* ==================== Story Card ==================== */
+.story-card {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 14px;
+  padding: 18px 22px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+}
+
+.story-card:hover {
+  border-color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+}
+
+.story-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.story-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ==================== Modal Popup ==================== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+  z-index: 999;
+}
+
+/* Popup Box */
+.modal-box {
+  width: 650px;
+  max-width: 90%;
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px 32px;
+  position: relative;
+  animation: zoomIn 0.25s ease-out;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #555;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+/* Full Title & Description */
+.modal-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.modal-desc {
+  font-size: 17px;
+  line-height: 1.75;
+  color: #444;
+  white-space: pre-wrap;
+  margin-top: 10px;
+}
+
+/* ==================== Navigation Buttons ==================== */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.nav-buttons button {
+  padding: 10px 20px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-buttons button:hover {
+  background: #333;
+}
+
+.nav-buttons button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* ==================== Animations ==================== */
+@keyframes fadeIn {
+  from { opacity: 0; } 
+  to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ==================== Responsive ==================== */
+@media(max-width: 900px) {
+  .stories-title,
+  .stories-list {
+    padding-left: 0;
+    margin-left: 0;
+  }
+
+  .modal-box {
+    width: 94%;
+  }
+}

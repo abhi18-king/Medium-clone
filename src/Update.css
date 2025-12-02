@@ -1,0 +1,85 @@
+.update-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  font-family: "Georgia", serif;
+}
+
+.update-box {
+  width: 700px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.update-box h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.update-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 20px;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  outline: none;
+  background: transparent;
+  margin-bottom: 20px;
+}
+
+.update-input:focus {
+  border-bottom-color: black;
+}
+
+.update-textarea {
+  width: 100%;
+  min-height: 250px;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  background: transparent;
+  border-bottom: 2px solid #ddd;
+  outline: none;
+  resize: vertical;
+}
+
+.update-textarea:focus {
+  border-bottom-color: black;
+}
+
+.update-btn {
+  background: black;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.update-btn:hover {
+  background: #333;
+}
+
+.cancel-btn {
+  margin-left: 15px;
+  background: #ececec;
+  color: #222;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.cancel-btn:hover {
+  background: #d4d4d4;
+}
